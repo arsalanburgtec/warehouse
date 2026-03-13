@@ -1,0 +1,58 @@
+.area-allocation-matrix {
+    position: relative;
+
+    .area-saving-indicator {
+        position: absolute;
+        top: 0;
+        right: 0;
+        background: rgba(255, 255, 255, 0.9);
+        padding: 4px 12px;
+        border-radius: 4px;
+        font-size: 0.85em;
+        color: #666;
+        z-index: 10;
+    }
+
+    .area-matrix-table {
+        th {
+            background-color: #f8f9fa;
+            vertical-align: middle;
+        }
+
+        .area-col-product {
+            min-width: 250px;
+            max-width: 400px;
+        }
+
+        .area-col-qty,
+        .area-col-available {
+            min-width: 100px;
+            width: 120px;
+        }
+
+        .area-col-area {
+            min-width: 120px;
+            width: 150px;
+        }
+
+        .area-name-input {
+            font-weight: 600;
+            max-width: 130px;
+            margin: 0 auto;
+        }
+
+        .area-qty-input {
+            max-width: 100px;
+            margin: 0 auto;
+
+            // Hide number input arrows
+            &::-webkit-outer-spin-button,
+            &::-webkit-inner-spin-button {
+                -webkit-appearance: none;
+                margin: 0;
+            }
+
+            -moz-appearance: textfield;
+        }
+    }
+}
